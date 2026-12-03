@@ -29,6 +29,10 @@ from sensors and circuits to firmware and cloud dashboards.
 
 - NPTEL: Introduction to Internet of Things
 - Basic Embedded Systems and IoT
+- Microsoft Learn: Get started with AI agent development on Azure (December 2026)
+- Microsoft Learn: Foundations of Agentic AI in GitHub (December 2026)
+- Microsoft Learn: Explore Microsoft 365 Copilot and agents (December 2026)
+- IBM Cognitive Class: Python 101 for Data Science (September 2023)
 - Internship in Full Stack Web Development
 - Internship at Joven Motors
 - Electrical Safety and Maintenance Training
